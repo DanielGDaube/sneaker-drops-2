@@ -16,7 +16,7 @@ public class CatalogService {
         this.brandService = brandService;
     }
 
-    public void getCatalog(){
-        Catalog catalog = new Catalog(sneakerService.getAll(),brandService.getAll());
+    public Catalog getCatalog(){
+        return new Catalog(sneakerService.getAll(),brandService.getAll());
     }
 }
